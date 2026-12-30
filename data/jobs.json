@@ -264,18 +264,18 @@
     {
       "title": "Senior Software Engineer, Web3 Backend",
       "company": "Robinhood",
-      "url": "https://boards.greenhouse.io/robinhood/jobs/8255840?t=gh_src=&gh_jid=8255840",
-      "location": "Menlo Park, CA; New York, NY",
-      "posted_date": "2026-11-09T09:45:20-05:00",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8255842?t=gh_src=&gh_jid=8255842",
+      "location": "Toronto, Canada",
+      "posted_date": "2026-11-09T09:45:22-05:00",
       "source": "greenhouse",
       "snippet": null
     },
     {
       "title": "Senior Software Engineer, Web3 Backend",
       "company": "Robinhood",
-      "url": "https://boards.greenhouse.io/robinhood/jobs/8255842?t=gh_src=&gh_jid=8255842",
-      "location": "Toronto, Canada",
-      "posted_date": "2026-11-09T09:45:22-05:00",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8255840?t=gh_src=&gh_jid=8255840",
+      "location": "Menlo Park, CA; New York, NY",
+      "posted_date": "2026-11-09T09:45:20-05:00",
       "source": "greenhouse",
       "snippet": null
     },
@@ -300,15 +300,6 @@
     {
       "title": "Software Engineer, Web3 Backend",
       "company": "Robinhood",
-      "url": "https://boards.greenhouse.io/robinhood/jobs/8258307?t=gh_src=&gh_jid=8258307",
-      "location": "Toronto, Canada",
-      "posted_date": "2026-11-09T09:45:42-05:00",
-      "source": "greenhouse",
-      "snippet": null
-    },
-    {
-      "title": "Software Engineer, Web3 Backend",
-      "company": "Robinhood",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8258305?t=gh_src=&gh_jid=8258305",
       "location": "Menlo Park, CA; New York, NY",
       "posted_date": "2026-11-09T09:45:40-05:00",
@@ -316,11 +307,11 @@
       "snippet": null
     },
     {
-      "title": "Staff Software Engineer, Tokenization",
+      "title": "Software Engineer, Web3 Backend",
       "company": "Robinhood",
-      "url": "https://boards.greenhouse.io/robinhood/jobs/7489950?t=gh_src=&gh_jid=7489950",
-      "location": "Menlo Park, CA; New York, NY",
-      "posted_date": "2026-12-22T12:28:45-05:00",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8258307?t=gh_src=&gh_jid=8258307",
+      "location": "Toronto, Canada",
+      "posted_date": "2026-11-09T09:45:42-05:00",
       "source": "greenhouse",
       "snippet": null
     },
@@ -330,6 +321,15 @@
       "url": "https://boards.greenhouse.io/robinhood/jobs/7489952?t=gh_src=&gh_jid=7489952",
       "location": "Toronto, Canada",
       "posted_date": "2026-12-22T12:28:47-05:00",
+      "source": "greenhouse",
+      "snippet": null
+    },
+    {
+      "title": "Staff Software Engineer, Tokenization",
+      "company": "Robinhood",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/7489950?t=gh_src=&gh_jid=7489950",
+      "location": "Menlo Park, CA; New York, NY",
+      "posted_date": "2026-12-22T12:28:45-05:00",
       "source": "greenhouse",
       "snippet": null
     },
@@ -350,6 +350,24 @@
       "posted_date": "2026-12-07T15:42:16-05:00",
       "source": "greenhouse",
       "snippet": null
+    },
+    {
+      "title": "Staff Cryptography Engineer",
+      "company": "SoFi",
+      "url": "https://sofi.com/careers/job/8244919003?gh_jid=8244919003",
+      "location": "WA - Seattle; UT - Cottonwood Heights; CA - San Francisco; NY - New York City; TX - Frisco",
+      "posted_date": "2026-12-30T09:39:27-05:00",
+      "source": "greenhouse",
+      "snippet": null
+    },
+    {
+      "title": "Servicing Administrator",
+      "company": "Figure",
+      "url": "https://www.indeed.com/viewjob?jk=451a8d0f4a90ee4c",
+      "location": null,
+      "posted_date": "2026-12-30",
+      "source": "indeed",
+      "snippet": "**About Figure**\n\nWe're Figure (Nasdaq: FIGR), and we're building the future of capital markets with blockchain and AI. We make lending faster and cheaper for everyone by automating the origination process and using blockchain as the source of truth for loan ownership and connection to our capital marketplace.\n\nIt's all one ecosystem that spans three lines of business:\n\n* Lending: HELOCs, cash-out refinance, DSCR loans, and crypto-backed loans for homeowners, investors, and small businesses. Thr"
     },
     {
       "title": "Workforce Management, Real-Time Analyst",
@@ -395,24 +413,6 @@
       "posted_date": "2026-12-15",
       "source": "indeed",
       "snippet": "**About Global Settlement**\n\nGlobal Settlement is building the settlement layer for regulated finance. Our core product, the Global Settlement Network (GSN), is a quantum-secure Layer 1 that lets banks, central banks, fintechs and asset issuers move regulated value (payments, tokenized real-world assets, stablecoins and CBDCs) across borders and across blockchains. Settlement is atomic with deterministic finality, value moves between chains without a bridge, and post-quantum cryptography is desi"
-    },
-    {
-      "title": "Post Close Specialist",
-      "company": "Figure",
-      "url": "https://www.indeed.com/viewjob?jk=f7fb03aa43ab6738",
-      "location": null,
-      "posted_date": "2026-12-14",
-      "source": "indeed",
-      "snippet": "**About Figure**\n\nWe're Figure (Nasdaq: FIGR), and we're building the future of capital markets with blockchain and AI. We make lending faster and cheaper for everyone by automating the origination process and using blockchain as the source of truth for loan ownership and connection to our capital marketplace.\n\nIt's all one ecosystem that spans three lines of business:\n\n* Lending: HELOCs, cash-out refinance, DSCR loans, and crypto-backed loans for homeowners, investors, and small businesses. Thr"
-    },
-    {
-      "title": "Compliance Lead, Customer Onboarding",
-      "company": "N3xt",
-      "url": "https://www.indeed.com/viewjob?jk=c554f79a72141300",
-      "location": null,
-      "posted_date": "2026-12-04",
-      "source": "indeed",
-      "snippet": "N3XT is a Wyoming-chartered Special Purpose Depository Institution (SPDI). We are a 100% reserved, non-lending bank designed to serve as a secure bridge between traditional capital markets and public blockchain infrastructure. Backed by **Paradigm**, **HACK VC**, **Winklevoss Capital**, and **Pharsalus**, we prioritize safety and transparency for institutional B2B clients.\n\n**Compliance Lead, Customer Onboarding**\n\n**Location:** Remote (US)\n\n**Job Type:** Full-Time\n\n**Department:** Compliance\n\n*"
     },
     {
       "title": "Business Development Executive | BTCC",
@@ -505,15 +505,6 @@
       "snippet": "Propr.xyz is building a new Operating System for prop firms, helping them leverage blockchain technology to make them more efficient. We enable prop firms to leverage perpetual futures on Hyperliquid, prediction markets, and spot assets. We are actively deploying our technologies to the largest prop firms in the world. The pace is intense, but the journey is exciting. **We only hire A-players. You need to be exceptional.**\n\n### **Responsibilities**\n\n* Support and enhance the real-time risk engin"
     },
     {
-      "title": "Adjunct Instructor- Continuing Workforce Education (Business and Financial Services)",
-      "company": "Florida State College at Jacksonville",
-      "url": "https://www.indeed.com/viewjob?jk=6f279c336c044bad",
-      "location": null,
-      "posted_date": "2026-03-05",
-      "source": "indeed",
-      "snippet": "Florida State College at Jacksonville (FSCJ) is committed to our employees and is pleased to offer challenging and fulfilling careers in these programs:\n\n* Entrepreneurship & Small Business Online Development Institute\n* Financial Strategies for Successful Retirement\n* HR Certification Exam Prep (PHR/SPHR)\n* Lean Six Yellow Belt\n* Lean Six Sigma Green Belt\n* Lean Six Black Belt\n* Online Blockchain Academy\n* Online Accounting & Finance Training\n* Online Business Skills Academy\n* Online Project Ma"
-    },
-    {
       "title": "Blockchain Security Expert - Security Audit Track",
       "company": "CertiK",
       "url": "https://www.indeed.com/viewjob?jk=70ab10d21cbbbedd",
@@ -577,33 +568,6 @@
       "snippet": "**Company Description**\n\nRaas Infotek LLC is an E-Verified IT consulting and software development firm with offices in US, India, and Canada and our customer profile is spread across multiple domains and verticals. We are currently seeking qualified individuals seeking IT training and or project placement. Qualified individuals will be currently in the U.S. on OPT/CPT, EAD (w/prior experience), GC, or are US Citizens.  \n  \n**Careers Raas Infotek LLC.**  \n**Raas Infotek** is growing rapidly, and"
     },
     {
-      "title": "Senior Blockchain Engineer, Protocols",
-      "company": "Chainalysis",
-      "url": "https://www.linkedin.com/jobs/view/4446844267",
-      "location": null,
-      "posted_date": "2026-12-27",
-      "source": "linkedin",
-      "snippet": "nan"
-    },
-    {
-      "title": "Developer Relations (Devrel) Manager - (Web3 / DeFi / Crypto)",
-      "company": "BNB Chain",
-      "url": "https://www.linkedin.com/jobs/view/4505503310",
-      "location": null,
-      "posted_date": "2026-12-26",
-      "source": "linkedin",
-      "snippet": "nan"
-    },
-    {
-      "title": "Blockchain Engineer II, Protocols",
-      "company": "Chainalysis",
-      "url": "https://www.linkedin.com/jobs/view/4503210634",
-      "location": null,
-      "posted_date": "2026-12-16",
-      "source": "linkedin",
-      "snippet": "nan"
-    },
-    {
       "title": "Operations Lead",
       "company": "CLERA",
       "url": "https://www.indeed.com/viewjob?jk=d0d47cc1c2f74c85",
@@ -613,15 +577,6 @@
       "snippet": "### **About the Role**\n\nOwn a core operational domain at an early-stage fintech, such as customer operations, payment operations, or financial crime operations. You will build the processes, metrics, tools, and automations that help operations scale without relying on proportional headcount growth.\n\n### **What You'll Do**\n\n* Handle operational cases directly at first, identify process breakdowns, and define metrics that show whether improvements are working.\n* Build and launch production automat"
     },
     {
-      "title": "Counsel (Commercial/Transactional)",
-      "company": "BitGo",
-      "url": "https://www.indeed.com/viewjob?jk=a4a15f045037d35a",
-      "location": null,
-      "posted_date": "2026-12-28",
-      "source": "indeed",
-      "snippet": "BitGo (NYSE: BTGO) is the digital asset infrastructure company delivering custody, wallets, staking, trading, financing, stablecoins, and settlement services from regulated cold storage. Since 2013, BitGo has focused on accelerating the transition of the financial system to a digital asset economy. BitGo maintains a global presence and multiple regulated entities, including BitGo Bank & Trust, National Association, the first federally chartered digital asset trust bank owned by a publicly traded"
-    },
-    {
       "title": "Crypto Specialist (Multiple Levels) - Federal Law Enforcement",
       "company": "Guidehouse",
       "url": "https://www.indeed.com/viewjob?jk=62f436f23e2cce84",
@@ -629,6 +584,24 @@
       "posted_date": "2026-12-23",
       "source": "indeed",
       "snippet": "**Job Family****:**\n\nInvestigation Consulting, Investigator\n\n**Travel Required****:**\n\nUp to 10%\n\n**Clearance Required****:**\n\nAbility to Obtain Public Trust\n\n**What You Will Do****:**\n\nGuidehouse is currently seeking junior-level, mid-level, and senior-level cryptocurrency specialists to be embedded on-site with a U.S. Federal law enforcement agency, in multiple locations across the United States and its territories.\n\n  \n\nSpecifically, Guidehouse is seeking talented professionals to support a U"
+    },
+    {
+      "title": "Crypto Compliance Lead, Marketing Communications",
+      "company": "Robinhood",
+      "url": "https://www.indeed.com/viewjob?jk=b0f9c474a7601650",
+      "location": null,
+      "posted_date": "2026-12-22",
+      "source": "indeed",
+      "snippet": "**Join us in building the future of finance.**\n----------------------------------------------\n\nOur mission is to democratize finance for all. An estimated $124 trillion of assets will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you're ready to be at the epicenter of this historic cultural and financial shift, keep reading.\n\n**About the team + role**\n-------------------------\n\nWe are building an elite team, applying frontier tec"
+    },
+    {
+      "title": "Pay-Per-Click Manager",
+      "company": "Coinhub Funded",
+      "url": "https://www.indeed.com/viewjob?jk=2c5da7bf7342f42c",
+      "location": null,
+      "posted_date": "2026-12-22",
+      "source": "indeed",
+      "snippet": "**The role**\n\nYou own paid acquisition: Google Search and YouTube, Meta, X, Reddit, Microsoft Ads and the specialist finance and crypto ad networks. The number you are measured on is cost per paid evaluation and the share of purchases that paid media brings in. This is a restricted vertical: getting and keeping accounts approved under each platform’s financial-products policy is half the job. You work with the web developer on landing pages and tracking and with the social media manager on creat"
     },
     {
       "title": "HubSpot Admin",
@@ -649,6 +622,15 @@
       "snippet": "**About Figure**\n\nWe're Figure (Nasdaq: FIGR), and we're building the future of capital markets with blockchain and AI. We make lending faster and cheaper for everyone by automating the origination process and using blockchain as the source of truth for loan ownership and connection to our capital marketplace.\n\nIt's all one ecosystem that spans three lines of business:\n\n* Lending: HELOCs, cash-out refinance, DSCR loans, and crypto-backed loans for homeowners, investors, and small businesses. Thr"
     },
     {
+      "title": "Financial Services Product Manager",
+      "company": "Tiger Analytics",
+      "url": "https://www.indeed.com/viewjob?jk=d1093c1e590a5acc",
+      "location": null,
+      "posted_date": "2026-12-15",
+      "source": "indeed",
+      "snippet": "**Shape the Future of AI. Transform the World's Leading Businesses.**\n\nTiger Analytics is one of the fastest-growing AI services firms, partnering with some of the world's largest and most influential organizations to redefine how business gets done. We help Fortune 500 companies harness the power of Artificial Intelligence, Generative AI, Data Science, Data Engineering and Advanced Analytics to solve their most complex challenges, unlock new growth opportunities, and create lasting business imp"
+    },
+    {
       "title": "Crypto Compliance Lead, DeFi",
       "company": "Robinhood",
       "url": "https://www.indeed.com/viewjob?jk=efc4c034670afb6c",
@@ -656,15 +638,6 @@
       "posted_date": "2026-12-09",
       "source": "indeed",
       "snippet": "**Join us in building the future of finance.**\n----------------------------------------------\n\nOur mission is to democratize finance for all. An estimated $124 trillion of assets will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you're ready to be at the epicenter of this historic cultural and financial shift, keep reading.\n\n**About the team + role**\n-------------------------\n\nWe are building an elite team, applying frontier tec"
-    },
-    {
-      "title": "Associate - Listings & Ecosystem Development",
-      "company": "BitGo",
-      "url": "https://www.indeed.com/viewjob?jk=f073adc8711976f4",
-      "location": null,
-      "posted_date": "2026-12-09",
-      "source": "indeed",
-      "snippet": "BitGo (NYSE: BTGO) is the digital asset infrastructure company delivering custody, wallets, staking, trading, financing, stablecoins, and settlement services from regulated cold storage. Since 2013, BitGo has focused on accelerating the transition of the financial system to a digital asset economy. BitGo maintains a global presence and multiple regulated entities, including BitGo Bank & Trust, National Association, the first federally chartered digital asset trust bank owned by a publicly traded"
     },
     {
       "title": "Senior Product Manager, Crypto Wallet",
@@ -676,27 +649,18 @@
       "snippet": "**Join us in building the future of finance.**\n----------------------------------------------\n\nOur mission is to democratize finance for all. An estimated $124 trillion of assets will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you're ready to be at the epicenter of this historic cultural and financial shift, keep reading.\n\n**About the team + role**\n-------------------------\n\nRobinhood set out to open the financial system to th"
     },
     {
-      "title": "Compliance Analyst",
-      "company": "OKG",
-      "url": "https://www.indeed.com/viewjob?jk=94b62755340c57b5",
-      "location": null,
-      "posted_date": "2026-12-09",
-      "source": "indeed",
-      "snippet": "**Who We Are**\n--------------\n\nAt OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom.\n\nOKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and decentralized crypto applications (dApps). OKX is also a trusted brand by hundreds of large institutions seeking access to crypto markets. We are safe and reliable, backed by our Proof of Reserves.\n\nAcross our multiple offices globally,"
-    },
-    {
-      "title": "Senior Product Manager - Growth",
+      "title": "Associate - Listings & Ecosystem Development",
       "company": "BitGo",
-      "url": "https://www.indeed.com/viewjob?jk=a3f33ff22f32c5c6",
+      "url": "https://www.indeed.com/viewjob?jk=f073adc8711976f4",
       "location": null,
       "posted_date": "2026-12-09",
       "source": "indeed",
       "snippet": "BitGo (NYSE: BTGO) is the digital asset infrastructure company delivering custody, wallets, staking, trading, financing, stablecoins, and settlement services from regulated cold storage. Since 2013, BitGo has focused on accelerating the transition of the financial system to a digital asset economy. BitGo maintains a global presence and multiple regulated entities, including BitGo Bank & Trust, National Association, the first federally chartered digital asset trust bank owned by a publicly traded"
     },
     {
-      "title": "Financial Operations Manager",
+      "title": "Senior Product Manager - Growth",
       "company": "BitGo",
-      "url": "https://www.indeed.com/viewjob?jk=453af5307bcb90c9",
+      "url": "https://www.indeed.com/viewjob?jk=a3f33ff22f32c5c6",
       "location": null,
       "posted_date": "2026-12-09",
       "source": "indeed",
@@ -847,38 +811,11 @@
       "snippet": "**About Futu US Inc.**\n\nFutu US Inc. stands at the forefront of financial services, housing two SEC registered broker-dealers alongside a cryptocurrency brokerage — all operating under the reputable wing of Futu Holdings Limited (Nasdaq: FUTU).\n\nOur core mission revolves around innovating the investing landscape through a digitized brokerage and wealth management platform that's designed to elevate the investment experience.\n\nHere's a closer look at our key entities:\n\n* Futu Clearing Inc.: An SE"
     },
     {
-      "title": "Senior Crypto Threat Analyst - Terrorism",
-      "company": "Elliptic",
-      "url": "https://www.linkedin.com/jobs/view/4449211448",
-      "location": null,
-      "posted_date": "2026-12-20",
-      "source": "linkedin",
-      "snippet": "nan"
-    },
-    {
-      "title": "Software Engineer - Crypto",
-      "company": "Alpaca",
-      "url": "https://www.linkedin.com/jobs/view/4494636795",
-      "location": null,
-      "posted_date": "2026-12-17",
-      "source": "linkedin",
-      "snippet": "nan"
-    },
-    {
       "title": "Lead Site Reliability Engineer (Blockchain)",
       "company": "Cielo Talent",
       "url": "https://www.linkedin.com/jobs/view/4501925592",
       "location": null,
       "posted_date": "2026-12-14",
-      "source": "linkedin",
-      "snippet": "nan"
-    },
-    {
-      "title": "Senior Product Counsel, Crypto",
-      "company": "Figure",
-      "url": "https://www.linkedin.com/jobs/view/4410297175",
-      "location": null,
-      "posted_date": "2026-12-10",
       "source": "linkedin",
       "snippet": "nan"
     },
@@ -892,42 +829,6 @@
       "snippet": "nan"
     },
     {
-      "title": "Director, Crypto and Tokenization Investment Risk Management",
-      "company": "Fidelity Investments",
-      "url": "https://www.linkedin.com/jobs/view/4500218341",
-      "location": null,
-      "posted_date": "2026-12-09",
-      "source": "linkedin",
-      "snippet": "nan"
-    },
-    {
-      "title": "Senior Product Manager, Crypto Wallet",
-      "company": "Robinhood",
-      "url": "https://www.linkedin.com/jobs/view/4445058389",
-      "location": null,
-      "posted_date": "2026-12-08",
-      "source": "linkedin",
-      "snippet": "nan"
-    },
-    {
-      "title": "Product Counsel, Tokenization & Digital Assets",
-      "company": "Alpaca",
-      "url": "https://www.linkedin.com/jobs/view/4498299068",
-      "location": null,
-      "posted_date": "2026-12-04",
-      "source": "linkedin",
-      "snippet": "nan"
-    },
-    {
-      "title": "Senior Blockchain Engineer",
-      "company": "ether.fi",
-      "url": "https://www.linkedin.com/jobs/view/4489144700",
-      "location": null,
-      "posted_date": "2026-11-09",
-      "source": "linkedin",
-      "snippet": "nan"
-    },
-    {
       "title": "Senior Web3 Engineer",
       "company": "TD",
       "url": "https://www.indeed.com/viewjob?jk=03320bb30a4a695f",
@@ -935,6 +836,15 @@
       "posted_date": "2026-12-28",
       "source": "indeed",
       "snippet": "**Work Location** :\n\nNew York, New York, United States of America\n\n**Hours:**\n\n40\n\n**Line of Business:**\n\nTechnology Solutions\n\n**Pay Detail:**\n\n$155,000 - $210,000 USD\n\nTD is committed to providing fair and equitable compensation opportunities to all colleagues. Growth opportunities and skill development are defining features of the colleague experience at TD. Our compensation policies and practices have been designed to allow colleagues to progress through the salary range over time as they pr"
+    },
+    {
+      "title": "Web3 Developer",
+      "company": "StackLogic Solutions LLC",
+      "url": "https://www.indeed.com/viewjob?jk=b960f6cda3be7087",
+      "location": null,
+      "posted_date": "2026-12-23",
+      "source": "indeed",
+      "snippet": "**Job Summary**\n\nWe’re seeking a Web3 Developer to build and maintain secure, scalable applications that connect blockchain-based services with modern web platforms. You’ll contribute across application design, front-end development, backend systems, and cloud infrastructure, working with product and engineering teammates through an Agile software development life cycle (SDLC). Your impact: By delivering reliable APIs and web services, you’ll help users interact with digital products smoothly an"
     },
     {
       "title": "Software Engineer, Web3 Backend",
@@ -962,6 +872,15 @@
       "posted_date": "2026-12-09",
       "source": "indeed",
       "snippet": "**Join the Rapidly Growing Team at Attivo Partners!**\n\nAre you dedicated to excellence and eager to advance your career? Passionate about technology and startups? Excited to work with some of the most innovative early-stage companies in the world? If so, Attivo Partners is the place for you!\n\n**Why Attivo?**\n\nAttivo Partners is a fast-growing full-service finance and accounting consulting firm headquartered in San Francisco, with a presence in major startup hubs across the US. Our remote teams s"
+    },
+    {
+      "title": "Compliance Analyst",
+      "company": "OKG",
+      "url": "https://www.indeed.com/viewjob?jk=94b62755340c57b5",
+      "location": null,
+      "posted_date": "2026-12-09",
+      "source": "indeed",
+      "snippet": "**Who We Are**\n--------------\n\nAt OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom.\n\nOKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and decentralized crypto applications (dApps). OKX is also a trusted brand by hundreds of large institutions seeking access to crypto markets. We are safe and reliable, backed by our Proof of Reserves.\n\nAcross our multiple offices globally,"
     },
     {
       "title": "Talent Acquisition",
@@ -1099,15 +1018,6 @@
       "snippet": "A Mission That Matters\n\nWe are building the future of AI-driven data infrastructure—real-time, privacy-first, and built for the next generation of applications. As an AI Innovator, you won’t just contribute ideas—you’ll help architect the core of a transformative platform, collaborating with leading minds across AI, Web3, and distributed systems to push the boundaries of what’s possible.\n\nIf you thrive in environments where you take ownership, solve high-impact problems, and push the limits of w"
     },
     {
-      "title": "Marketing Manager",
-      "company": "VIMworld",
-      "url": "https://www.indeed.com/viewjob?jk=eb51173b51bdabfb",
-      "location": null,
-      "posted_date": "2026-02-27",
-      "source": "indeed",
-      "snippet": "**Marketing Manager** **Location: Las Vegas only**\n\n**Company Overview:**\n\nVIMworld Inc is a Web3, Blockchain, Defi, crypto, smart NFT platform that provides a secure and easy-to-use ecosystem for its users. We are committed to be a leader in providing the most innovative and advanced solutions in the industry.\n\n**Job Summary:**\n\nWe are seeking a highly motivated and creative Marketing Manager to join our Las Vegas office. As the Marketing Manager, you will be responsible for driving customer ac"
-    },
-    {
       "title": "Anti Money Laundering Analyst (Evergreen)",
       "company": "CoinFlip",
       "url": "https://www.indeed.com/viewjob?jk=75e42a9e1bbe75f1",
@@ -1117,13 +1027,13 @@
       "snippet": "locations\n\nChicago, IL, USA\n\ntime type\n\nFull time\n\nposted on\n\nPosted 30+ Days Ago\n\njob requisition id\n\nJR100168\n\nCoinFlip is a global digital currency platform company focused on providing consumers with simple and secure access to buy and sell cryptocurrency. The company operates the world's largest network of cryptocurrency kiosks by transaction volume, with more than 5,500 kiosks across 49 U.S. states, Puerto Rico, Canada, Australia, New Zealand, South Africa, Italy, Panama, Brazil, Mexico, a"
     },
     {
-      "title": "Sales and Partnership Manager",
+      "title": "Marketing Manager",
       "company": "VIMworld",
-      "url": "https://www.indeed.com/viewjob?jk=1384bb5c82c1dfbf",
+      "url": "https://www.indeed.com/viewjob?jk=eb51173b51bdabfb",
       "location": null,
       "posted_date": "2026-02-27",
       "source": "indeed",
-      "snippet": "**Job Title:** Sales and Partnership Manager\n\n**Location:** Las Vegas only\n\n**Company Overview:**\n\nVIMworld Inc is a Web3, Blockchain, Defi, crypto, smart NFT platform that provides a secure and easy-to-use ecosystem for its users. We are committed to be a leader in providing the most innovative and advanced solutions in the industry.\n\n**Job Summary:**\n\nWe are seeking a highly motivated, outgoing and proactive Sales and Partnership Manager to join our Marketing team from our Las Vegas office. Yo"
+      "snippet": "**Marketing Manager** **Location: Las Vegas only**\n\n**Company Overview:**\n\nVIMworld Inc is a Web3, Blockchain, Defi, crypto, smart NFT platform that provides a secure and easy-to-use ecosystem for its users. We are committed to be a leader in providing the most innovative and advanced solutions in the industry.\n\n**Job Summary:**\n\nWe are seeking a highly motivated and creative Marketing Manager to join our Las Vegas office. As the Marketing Manager, you will be responsible for driving customer ac"
     },
     {
       "title": "Senior Web3 Back End Engineer",
@@ -1162,20 +1072,20 @@
       "snippet": "At **ITRADE STEM**, we help create jobs and support the future of industries like space, technology, energy, and manufacturing. We do this by creating programs that teach skills and support sustainable growth. Join us on our mission to Redefine STEM!\n\n**JOB OVERVIEW:**\n\nWe are looking for a **Lead Quality Assurance Engineer** for an exciting remote opportunity based in Miami. Our client is a leader in Web3 innovation, developing cutting-edge applications in cryptocurrency trading and blockchain"
     },
     {
-      "title": "Manager, Digital Assets Transformation",
-      "company": "Deloitte",
-      "url": "https://www.linkedin.com/jobs/view/4495504088",
+      "title": "Senior Blockchain Engineer, Protocols",
+      "company": "Chainalysis",
+      "url": "https://www.linkedin.com/jobs/view/4446844267",
       "location": null,
-      "posted_date": "2026-12-18",
+      "posted_date": "2026-12-27",
       "source": "linkedin",
       "snippet": "nan"
     },
     {
-      "title": "Head of Blockchain Security",
-      "company": "CoinDesk",
-      "url": "https://www.linkedin.com/jobs/view/4465032377",
+      "title": "Senior Crypto Threat Analyst - Terrorism",
+      "company": "Elliptic",
+      "url": "https://www.linkedin.com/jobs/view/4449211448",
       "location": null,
-      "posted_date": "2026-12-09",
+      "posted_date": "2026-12-20",
       "source": "linkedin",
       "snippet": "nan"
     },
@@ -1288,6 +1198,15 @@
       "snippet": "Description:\n\nSeeking full-time Data Center Technicians for our Fort Stockton, Texas Location.\n\n* All Shifts Available\n* Monday-Friday w/ rotational weekends\n* On-call availability for emergency service preferred\n\nCormint Data Systems is hiring qualified data center technicians in the Fort Stockton, Texas area to\n\nsupport a unique data center environment. The responsibilities of this role include installing, maintaining\n\nand repairing cryptocurrency miners and facility equipment alongside fellow"
     },
     {
+      "title": "EXPERIENCED TRADER",
+      "company": "XR Trading LLC",
+      "url": "https://www.indeed.com/viewjob?jk=726178d80a2f3ee5",
+      "location": null,
+      "posted_date": "2026-02-27",
+      "source": "indeed",
+      "snippet": "XR Trading is a proprietary trading firm with employees in the Netherlands, Singapore, UK and US. XR participates in a wide variety of marketplaces including global futures, equities, commodities, options, fixed income, and cryptocurrencies. Our culture emphasizes teamwork and focuses on continuous integration and test-driven development.\n\nWe embrace opportunistic hiring by welcoming exceptional talent even when a specific role may not be open. If you are highly skilled, motivated, and eager to"
+    },
+    {
       "title": "Cryptocurrency Account Executive",
       "company": "TritonCrypto Fund",
       "url": "https://www.indeed.com/viewjob?jk=a4c3119f49933703",
@@ -1295,24 +1214,6 @@
       "posted_date": "2024-11-23",
       "source": "indeed",
       "snippet": "**Company Description**\n\nTriton is calling all highly motivated individuals to be a part of an on-going revolution. Bitcoin and other various cryptocurrencies have made their way into conversations taking place all across the globe. Our mission is to change the way people invest in Cryptocurrency and other digital assets in a manner aligned with their short and long term financial goals. By combining years of traditional investment advisory experience with the emerging digital assets sector, we"
-    },
-    {
-      "title": "Blockchain Investigator, Financial Crimes, US",
-      "company": "Crypto.com",
-      "url": "https://www.linkedin.com/jobs/view/4496831253",
-      "location": null,
-      "posted_date": "2026-12-29",
-      "source": "linkedin",
-      "snippet": "nan"
-    },
-    {
-      "title": "Sanctions Crypto Investigator",
-      "company": "Robinhood",
-      "url": "https://www.linkedin.com/jobs/view/4482236932",
-      "location": null,
-      "posted_date": "2026-12-10",
-      "source": "linkedin",
-      "snippet": "nan"
     },
     {
       "title": "HR Business Partner (Onsite)",
@@ -1335,7 +1236,7 @@
     {
       "title": "AI Prompt Engineer",
       "company": "defi SOLUTIONS",
-      "url": "https://www.indeed.com/viewjob?jk=e569df739ff2ea9e",
+      "url": "https://www.indeed.com/viewjob?jk=b6b9cf79fee8ee93",
       "location": null,
       "posted_date": "2026-12-10",
       "source": "indeed",
@@ -1351,15 +1252,6 @@
       "snippet": "**About defi SOLUTIONS:**\n\nIt’s an exciting time to join defi!\n\ndefi SOLUTIONS is a pioneer in end-to-end, SaaS loan originations, servicing, and managed servicing solutions. Our customers include the highest-volume captive auto lenders, banks, credit unions, and finance companies in North America. We have more than three decades of experience helping lenders reduce time-to-market, streamline operations, and customize lending processes with proven, scalable performance.\n\nLearn more at defisoluti"
     },
     {
-      "title": "Customer Service Specialist",
-      "company": "defi SOLUTIONS",
-      "url": "https://www.indeed.com/viewjob?jk=60c4af8648000dde",
-      "location": null,
-      "posted_date": "2026-12-01",
-      "source": "indeed",
-      "snippet": "**About defi SOLUTIONS:**\n\ndefi SOLUTIONS is a pioneer in end-to-end, SaaS loan originations, servicing, and managed servicing solutions. Our customers include the highest volume captive auto lenders, banks, credit unions, and finance companies in North America. We have more than three decades of experience helping lenders reduce time-to-market, streamline operations, and customer lending processes with proven, scalable performance.\n\n**What is in it for You?**\n\n* Paid Training\n* Up to four weeks"
-    },
-    {
       "title": "Technical Account Executive",
       "company": "defi SOLUTIONS",
       "url": "https://www.indeed.com/viewjob?jk=5065daf01f4d5aac",
@@ -1371,7 +1263,7 @@
     {
       "title": "Senior Software Engineer",
       "company": "defi SOLUTIONS",
-      "url": "https://www.indeed.com/viewjob?jk=2678054badb182a4",
+      "url": "https://www.indeed.com/viewjob?jk=fc329ed61e667bb3",
       "location": null,
       "posted_date": "2026-11-03",
       "source": "indeed",
@@ -1380,63 +1272,45 @@
     {
       "title": "Senior Client Executive",
       "company": "defi SOLUTIONS",
-      "url": "https://www.indeed.com/viewjob?jk=3625824ebdf0d8f1",
+      "url": "https://www.indeed.com/viewjob?jk=53c69bf289ba6d11",
       "location": null,
       "posted_date": "2026-02-28",
       "source": "indeed",
       "snippet": "**About defi SOLUTIONS:**\n\nIt’s an exciting time to join defi!\n\ndefi SOLUTIONS partners with captives, banks, credit unions, and finance companies of all types and sizes to allow lenders to focus and transform their operations. The company’s comprehensive suite of originations, servicing, and managed servicing solutions together with technology-enabled processing services creates a flexible, configurable, and scalable platform that addresses lenders and borrowers ever-evolving needs. defi SOLUTI"
     },
     {
-      "title": "Documentation & Administrative Specialist - Mortgage Warehouse Lending",
-      "company": "Customers Bank",
-      "url": "https://www.indeed.com/viewjob?jk=8350ab2f9100ce4f",
+      "title": "Director, Crypto and Tokenization Investment Risk Management",
+      "company": "Fidelity Investments",
+      "url": "https://www.linkedin.com/jobs/view/4500218341",
       "location": null,
-      "posted_date": "2026-12-03",
-      "source": "indeed",
-      "snippet": "At Customers Bank, we believe in working hard, working smart, working together to deliver memorable customer experiences and having fun. Our vision, mission, and values guide us along our path to achieve excellence. Passion, attitude, creativity, integrity, alignment, and execution are cornerstones of our behaviors. They define who we are as an organization and as individuals. Everyone is encouraged to have personal development plans. By doing so, our team members are on their way to achieve the"
-    },
-    {
-      "title": "Senior Product Manager, Crypto Wallet",
-      "company": "Robinhood",
-      "url": "https://www.linkedin.com/jobs/view/4445060381",
-      "location": null,
-      "posted_date": "2026-12-27",
+      "posted_date": "2026-12-30",
       "source": "linkedin",
       "snippet": "nan"
     },
     {
-      "title": "Principal Product Manager - Tokenization",
-      "company": "Digital Asset",
-      "url": "https://www.linkedin.com/jobs/view/4472337951",
+      "title": "Director Of Engineering - Major Crypto Infrastructure Business - REMOTE",
+      "company": "Node & Vector",
+      "url": "https://www.linkedin.com/jobs/view/4505089196",
       "location": null,
-      "posted_date": "2026-12-26",
+      "posted_date": "2026-12-29",
       "source": "linkedin",
       "snippet": "nan"
     },
     {
-      "title": "AML Digital Assets Director",
-      "company": "The Depository Trust & Clearing Corporation (DTCC)",
-      "url": "https://www.linkedin.com/jobs/view/4473917722",
+      "title": "Blockchain Developer",
+      "company": "CertaVale Verification LLC",
+      "url": "https://www.linkedin.com/jobs/view/4504437009",
       "location": null,
-      "posted_date": "2026-12-25",
+      "posted_date": "2026-12-22",
       "source": "linkedin",
       "snippet": "nan"
     },
     {
-      "title": "Senior Blockchain Engineer VP – Digital Assets",
-      "company": "Barclays",
-      "url": "https://www.linkedin.com/jobs/view/4502076357",
+      "title": "Manager, Digital Assets Transformation",
+      "company": "Deloitte",
+      "url": "https://www.linkedin.com/jobs/view/4495504088",
       "location": null,
-      "posted_date": "2026-12-21",
-      "source": "linkedin",
-      "snippet": "nan"
-    },
-    {
-      "title": "Sr Director, Product Management, Crypto",
-      "company": "PayPal",
-      "url": "https://www.linkedin.com/jobs/view/4472204004",
-      "location": null,
-      "posted_date": "2026-12-20",
+      "posted_date": "2026-12-18",
       "source": "linkedin",
       "snippet": "nan"
     },
@@ -1450,38 +1324,47 @@
       "snippet": "nan"
     },
     {
-      "title": "Digital Assets Product Manager, Associate Director",
-      "company": "The Depository Trust & Clearing Corporation (DTCC)",
-      "url": "https://www.linkedin.com/jobs/view/4458779105",
-      "location": null,
-      "posted_date": "2026-12-10",
-      "source": "linkedin",
-      "snippet": "nan"
-    },
-    {
-      "title": "IB Digital Assets Business and Initiative manager",
-      "company": "UBS",
-      "url": "https://www.linkedin.com/jobs/view/4491191644",
+      "title": "Head of Blockchain Security",
+      "company": "CoinDesk",
+      "url": "https://www.linkedin.com/jobs/view/4465032377",
       "location": null,
       "posted_date": "2026-12-09",
       "source": "linkedin",
       "snippet": "nan"
     },
     {
-      "title": "Senior Data Management Professional - Data Product Owner - Digital Assets & Market Innovation",
-      "company": "Bloomberg",
-      "url": "https://www.linkedin.com/jobs/view/4497473313",
+      "title": "Manager-Data Privacy Program",
+      "company": "Wingstop",
+      "url": "https://www.indeed.com/viewjob?jk=9dc5ae603e75384e",
       "location": null,
-      "posted_date": "2026-12-08",
-      "source": "linkedin",
-      "snippet": "nan"
+      "posted_date": "2026-12-29",
+      "source": "indeed",
+      "snippet": "**WHO WE ARE**\n\nWe’re not in the wing business. We’re in the flavor business. It’s been our mission To Serve the World Flavor since we first opened in 1994, and we’re just getting started. 1997 saw the opening of our first brand partner operated Wingstop location, and we now operate and franchise more than 1,950 locations worldwide. It’s flavor that defines us and has made Wingstop one of the fastest growing brands in the restaurant industry.\n\nAbove all else – our success is a result of our peop"
     },
     {
-      "title": "Senior Data Management Professional - Data Product Owner - Digital Assets & Marketing Innovation",
-      "company": "Bloomberg",
-      "url": "https://www.linkedin.com/jobs/view/4497472315",
+      "title": "LOCAL SALES ASSISTANT/TRAFFIC COORDINATOR - KMOV",
+      "company": "GRAY MEDIA",
+      "url": "https://www.indeed.com/viewjob?jk=75cf9fd59dc7349f",
       "location": null,
       "posted_date": "2026-12-08",
+      "source": "indeed",
+      "snippet": "**About Gray Media:**\n\nToday, we are a growing multimedia company headquartered in Atlanta, Georgia. We are the nation's largest owner of top-rated local television stations and digital assets serving 117 full-power television markets that collectively reach approximately 37% of US television households. The portfolio includes 80 markets with the top-rated television station and 100 markets with the first- and/or second-highest-rated television station in average all-day ratings across 116 of su"
+    },
+    {
+      "title": "Music Partnerships Coordinator",
+      "company": "COMPLEX",
+      "url": "https://www.indeed.com/viewjob?jk=cc7c6633188571bc",
+      "location": null,
+      "posted_date": "2026-12-04",
+      "source": "indeed",
+      "snippet": "**Company And Culture**\n\nComplex is the definitive platform for global youth culture and music lifestyle, seamlessly integrating cutting-edge content, commerce and live experiences with unparalleled scale. Through innovative content, Complex tells stories of music, streetwear and style, sports, art and beyond. Its content engages in a dynamic conversation with the audience, reflecting and shaping the zeitgeist of convergence culture. A powerful media juggernaut paired with a curated marketplace,"
+    },
+    {
+      "title": "Senior Product Manager, Crypto Wallet",
+      "company": "Robinhood",
+      "url": "https://www.linkedin.com/jobs/view/4445058389",
+      "location": null,
+      "posted_date": "2026-12-30",
       "source": "linkedin",
       "snippet": "nan"
     },
@@ -1513,6 +1396,24 @@
       "snippet": "**Join us in building the future of finance.**\n----------------------------------------------\n\nOur mission is to democratize finance for all. An estimated $124 trillion of assets will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you're ready to be at the epicenter of this historic cultural and financial shift, keep reading.\n\n**About the team + role**\n-------------------------\n\nWe are building an elite team, applying frontier tec"
     },
     {
+      "title": "Senior Blockchain Engineer VP – Digital Assets",
+      "company": "Barclays",
+      "url": "https://www.indeed.com/viewjob?jk=e666edb1a996778e",
+      "location": null,
+      "posted_date": "2026-12-17",
+      "source": "indeed",
+      "snippet": "Date live: 12/17/2026\n\nBusiness Area: Global Payment Services\n\nArea of Expertise: Technology\n\nContract: Permanent\n\nReference Code: JR-0000129645\n\nSalary / Rate **$ 170,000.00 - $ 230,000.00**\n\n  \n\nEmbark on a transformative journey as a Senior Blockchain Engineer VP – Digital Assets. At Barclays, our vision is clear –to redefine the future of banking and help craft innovative solutions. In this role, you will join a team working at the ground floor of a 0-to-1 build. You will help design, build,"
+    },
+    {
+      "title": "GalaxyOne Compliance Associate",
+      "company": "GALAXY",
+      "url": "https://www.indeed.com/viewjob?jk=8e03f512be7551ee",
+      "location": null,
+      "posted_date": "2026-12-10",
+      "source": "indeed",
+      "snippet": "**Who We Are:**\n\n  \n\nGalaxy Digital Inc. (Nasdaq: GLXY) is a global leader in digital assets and data center infrastructure, growing the economy that runs on code. Galaxy delivers the onchain infrastructure that connects institutions to digital assets, including trading, advisory, asset management, staking, self-custody, and tokenization. Galaxy also develops and operates data center infrastructure to power AI and HPC workloads. Anchored by its Helios campus in Texas, Galaxy is building a multi-"
+    },
+    {
       "title": "Senior Product Manager - Tokenization & Stablecoin Infrastructure",
       "company": "BitGo",
       "url": "https://www.indeed.com/viewjob?jk=ec7193a2517b9df2",
@@ -1520,24 +1421,6 @@
       "posted_date": "2026-12-09",
       "source": "indeed",
       "snippet": "BitGo (NYSE: BTGO) is the digital asset infrastructure company delivering custody, wallets, staking, trading, financing, stablecoins, and settlement services from regulated cold storage. Since 2013, BitGo has focused on accelerating the transition of the financial system to a digital asset economy. BitGo maintains a global presence and multiple regulated entities, including BitGo Bank & Trust, National Association, the first federally chartered digital asset trust bank owned by a publicly traded"
-    },
-    {
-      "title": "Software Engineer, Web3 Backend",
-      "company": "Robinhood",
-      "url": "https://www.indeed.com/viewjob?jk=6d053554bcf29178",
-      "location": null,
-      "posted_date": "2026-12-09",
-      "source": "indeed",
-      "snippet": "**Join us in building the future of finance.**\n----------------------------------------------\n\nOur mission is to democratize finance for all. An estimated $124 trillion of assets will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you're ready to be at the epicenter of this historic cultural and financial shift, keep reading.\n\n### **About the team + role**\n\nWe are building an elite team, applying frontier technologies to the world"
-    },
-    {
-      "title": "Associate, Social Media Lead",
-      "company": "GALAXY",
-      "url": "https://www.indeed.com/viewjob?jk=be5e19cf3f984eeb",
-      "location": null,
-      "posted_date": "2026-12-09",
-      "source": "indeed",
-      "snippet": "**Who We Are:**\n\n  \n\nGalaxy Digital Inc. (Nasdaq: GLXY) is a global leader in digital assets and data center infrastructure, growing the economy that runs on code. Galaxy delivers the onchain infrastructure that connects institutions to digital assets, including trading, advisory, asset management, staking, self-custody, and tokenization. Galaxy also develops and operates data center infrastructure to power AI and HPC workloads. Anchored by its Helios campus in Texas, Galaxy is building a multi-"
     },
     {
       "title": "Principal Product Manager - Tokenization",
@@ -1556,33 +1439,6 @@
       "posted_date": "2026-12-04",
       "source": "indeed",
       "snippet": "**Job Overview**\n\nAs a Tokenization Executive – Latin America, you’ll grow business opportunities for tokenization solutions across the region. You’ll build trusted client relationships, identify prospects, and guide enterprise sales from initial conversations through negotiation and deal closing. You’ll work closely with marketing and internal teams to align client needs with practical plans and deliver a smooth sales process.\n\n**Responsibilities**\n\n* Lead business development management, prosp"
-    },
-    {
-      "title": "Sr. Director of Digital Assets/Tokenization - US PA27Q1DIGSALJH122",
-      "company": "SS&C",
-      "url": "https://www.indeed.com/viewjob?jk=874541a6c5ec6a42",
-      "location": null,
-      "posted_date": "2026-12-02",
-      "source": "indeed",
-      "snippet": "SS&C is a leading provider of mission-critical, AI-powered technology and services empowering financial services and healthcare organizations to work smarter, faster, and securely. Founded in 1986, SS&C is headquartered in Windsor, Connecticut, and has offices worldwide. More than 23,000 financial services and healthcare organizations, from the world's largest companies to small and mid-market firms, rely on SS&C for expertise, scale, and technology.\n\n  \n\n**Job Description**\n\n  \n\n**Sr. Director"
-    },
-    {
-      "title": "Staff AI Engineer",
-      "company": "American Express",
-      "url": "https://www.indeed.com/viewjob?jk=9041fa72aca7c0df",
-      "location": null,
-      "posted_date": "2026-11-19",
-      "source": "indeed",
-      "snippet": "At American Express, AI is reshaping the future of commerce and redefining the experiences our commercial customers and card members expect. Within Amex Technology, we are building platforms, products, and governance that enable agentic AI systems to operate responsibly and at scale across the enterprise.\n\nOur focus is on agentic AI development: designing intelligent, adaptive systems that can plan, reason, and act across complex workflows with appropriate levels of autonomy. These systems power"
-    },
-    {
-      "title": "Borrower Advocate",
-      "company": "Figure",
-      "url": "https://www.indeed.com/viewjob?jk=70b4875f63aa7a2b",
-      "location": null,
-      "posted_date": "2026-11-19",
-      "source": "indeed",
-      "snippet": "**About Figure**\n\nFigure Technology Solutions, Inc. (Nasdaq: FIGR; OPEN: FGRS) is the leading blockchain-native capital marketplace for the origination, funding, sale and trading of tokenized assets. More than 480 partners use its loan origination system and capital marketplace. Collectively, Figure and its partners have originated over $30 billion of loans to date, among other products. The fastest growing components are Figure Connect, its credit marketplace, and Democratized Prime, Figure's o"
     },
     {
       "title": "Tokenization Business Lead",
@@ -1612,6 +1468,15 @@
       "snippet": "At Ripple, we're building a world where value moves like information does today. It's big, it's bold, and we're already doing it. Through our crypto solutions for financial institutions, businesses, governments and developers, we are improving the global financial system and creating greater economic fairness and opportunity for more people, in more places around the world. And we get to do the best work of our career and grow our skills surrounded by colleagues who have our backs.\n\nIf you're re"
     },
     {
+      "title": "Transfer Agency and Tokenization - Investment Management Manager",
+      "company": "Deloitte",
+      "url": "https://www.indeed.com/viewjob?jk=c934bdad45137970",
+      "location": null,
+      "posted_date": "2026-10-18",
+      "source": "indeed",
+      "snippet": "**Enterprise Operations & Risk - Transfer Agency and Tokenization - Investment Management Manager**  \n  \nOur Deloitte Regulatory, Risk & Forensic team helps client leaders translate multifaceted risk and an evolving regulatory environment into defensible actions that strengthen, protect, and transform their organization. Join our team and use advanced data, AI, and emerging technologies with industry insights to help clients bring clarity from complexity and accelerate their path to value creati"
+    },
+    {
       "title": "SVP, Tokenization",
       "company": "Cross River Bank",
       "url": "https://www.indeed.com/viewjob?jk=9ac2a07abe096abb",
@@ -1639,14 +1504,14 @@
       "snippet": "### **About Zuora**\n\nAt Zuora, we help businesses grow smarter and adapt faster. Our platform powers modern business models — from subscriptions and usage-based pricing to AI-driven and outcome-based offerings — helping companies launch new products, automate complex billing, and unlock predictable, recurring revenue.\n\nWe've led the Subscription Economy for more than a decade. Now we're evolving again by building the definitive platform for quote to cash and helping companies monetize their prod"
     },
     {
-      "title": "Digital Assets Technical Architect",
-      "company": "Deloitte",
-      "url": "https://www.indeed.com/viewjob?jk=a484a3c38c01f2aa",
+      "title": "Python Developer with LLM, GCP",
+      "company": "Sparc technology services inc",
+      "url": "https://www.indeed.com/viewjob?jk=86254927b2a49173",
       "location": null,
-      "posted_date": "2026-05-30",
+      "posted_date": "2026-04-23",
       "source": "indeed",
-      "snippet": "Join our AI & Engineering team in transforming technology platforms, driving innovation, and helping make a significant impact on our clients' success. You'll work alongside talented professionals reimagining and re-engineering operations and processes that are critical to businesses. Your contributions can help clients improve financial performance, accelerate new digital ventures, and fuel growth through innovation.  \n  \nAI & Engineering leverages cutting-edge engineering capabilities to build"
+      "snippet": "Python Developer – data engineering – GCP – Working  \n  \nExp with LLMs etc  \n  \nbuilding custom Python applications for large-scale data  \nbuilding pipelines for data processing and deploying in GCP  \nSolid foundation in Machine Learning  \n  \nExtensive experience working with Large Language Models (LLMs) such as Gemini, Claude, and GPT with in-depth understanding of tokenization, embeddings, and context management.  \n  \nAdvanced expertise in Prompt Engineering, fine-tuning, and Retrieval-Augment"
     }
   ],
-  "count": 183
+  "count": 168
 }
